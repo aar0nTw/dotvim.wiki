@@ -8,4 +8,4 @@
 - [KeitaNakamura/neodark.vim](https://github.com/KeitaNakamura/neodark.vim)
 - [bluz71/vim-nightfly-guicolors](https://github.com/bluz71/vim-nightfly-guicolors)
 
-see see [config/themes.toml](https://github.com/aar0nTw/dotvim/blob/main/dein/config/themes.toml)
+see [config/themes.toml](https://github.com/aar0nTw/dotvim/blob/main/dein/config/themes.toml)
