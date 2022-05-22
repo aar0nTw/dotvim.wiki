@@ -37,12 +37,12 @@ see [config/plugins.toml](https://github.com/aar0nTw/dotvim/blob/main/dein/confi
 
 ## Lazy
 
-- [mattn/emmet-vim](https://github.com/mattn/emmet-vim) `on_ft: ['html']`
-- [vim-scripts/gitignore.vim](https://github.com/vim-scripts/gitignore.vim/) `on_ft: ['gitignore']`
+- [mattn/emmet-vim](https://github.com/mattn/emmet-vim)                       `on_ft: ['html']`
+- [vim-scripts/gitignore.vim](https://github.com/vim-scripts/gitignore.vim/)  `on_ft: ['gitignore']`
 - [leafgarland/typescript-vim](https://github.com/leafgarland/typescript-vim) `on_ft: ['typescript']`
-- [elzr/vim-json](https://github.com/elzr/vim-json) `on_ft: ['json']`
-- [fatih/vim-go](https://github.com/fatih/vim-go) `on_ft: ['go']`
-- [cespare/vim-toml](https://github.com/cespare/vim-toml) `on_ft: ['toml]`
-- [preservim/vim-markdown](https://github.com/preservim/vim-markdown) `on_ft: ['md', 'markdown']`
+- [elzr/vim-json](https://github.com/elzr/vim-json)                           `on_ft: ['json']`
+- [fatih/vim-go](https://github.com/fatih/vim-go)                             `on_ft: ['go']`
+- [cespare/vim-toml](https://github.com/cespare/vim-toml)                     `on_ft: ['toml]`
+- [preservim/vim-markdown](https://github.com/preservim/vim-markdown)         `on_ft: ['md', 'markdown']`
 
 see [config/plugins.lazy.toml](https://github.com/aar0nTw/dotvim/blob/main/dein/config/plugins.lazy.toml)
