@@ -9,6 +9,7 @@
 - [junegunn/fzf.vim](https://github.com/junegunn/fzf.vim)
 - [kassio/neoterm](https://github.com/kassio/neoterm)
 - [terrortylor/nvim-comment](https://github.com/terrortylor/nvim-comment)
+- [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp)
 - [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 - [rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify)
 - [kyazdani42/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua)
